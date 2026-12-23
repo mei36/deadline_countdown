@@ -1,0 +1,6 @@
+# date は YYYY-MM-DD の形式で書く
+deadlines:
+  - name: レポート提出
+    date: 2027-01-15
+  - name: 発表会
+    date: 2027-02-10
