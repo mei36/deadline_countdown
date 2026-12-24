@@ -46,3 +46,11 @@ def test_publishes_countdown_and_reloads_file(ros, tmp_path):
     executor.shutdown()
     node.destroy_node()
     listener.destroy_node()
+
+
+def test_period_accepts_integer(ros, tmp_path):
+    node = CountdownNode(parameter_overrides=[
+        Parameter('deadlines_file', value=str(tmp_path / 'deadlines.yaml')),
+        Parameter('period', value=1),
+    ])
+    node.destroy_node()
