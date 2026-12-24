@@ -4,6 +4,7 @@
 
 import datetime
 
+from rcl_interfaces.msg import ParameterDescriptor
 import rclpy
 from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
@@ -19,7 +20,8 @@ class CountdownNode(Node):
     def __init__(self, **kwargs):
         super().__init__('deadline_countdown', **kwargs)
         self.path = self.declare_parameter('deadlines_file', '').value
-        period = self.declare_parameter('period', 5.0).value
+        any_type = ParameterDescriptor(dynamic_typing=True)
+        period = float(self.declare_parameter('period', 5.0, any_type).value)
         self.warn_days = self.declare_parameter('warn_days', 7).value
         today = self.declare_parameter('today', '').value
 
