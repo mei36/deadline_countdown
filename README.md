@@ -14,7 +14,7 @@ GitHub Actions で次の2つの ROS 2 ディストリビューションをテス
 
 ## インストール
 
-ROS 2 と rosdep、colcon が使える状態で実行してください。`humble` の場合は `jazzy` を読み替えます。
+ROS 2 と rosdep、colcon が使える状態で実行してください。Humble の場合は、コマンド中の `jazzy` を `humble` に置き換えてください。
 
 ```bash
 $ source /opt/ros/jazzy/setup.bash
