@@ -114,7 +114,7 @@ $ bash src/deadline_countdown/test/test.bash
 
 ## 著作権とLICENSE
 
-- このソフトウェアパッケージは、 [3条項BSDライセンス] の下、再頒布および使用が許可されます。
+- このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
 
 © 2026 Meina Fukazawa
 
