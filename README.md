@@ -89,9 +89,9 @@ $ ros2 run deadline_countdown countdown --ros-args -p deadlines_file:=$HOME/dead
 
 ## 必要なソフトウェア
 
-- ROS 2 (Humble または Jazzy)
+- ROS 2（Humble または Jazzy）
 - Python 3
-- PyYAML（`python3-yaml`)
+- PyYAML（`python3-yaml`）
 - pytest（テストを実行する場合）
 
 
