@@ -17,14 +17,14 @@ GitHub Actions で次の2つの ROS 2 ディストリビューションをテス
 ROS 2 と rosdep、colcon が使える状態で実行してください。`humble` の場合は `jazzy` を読み替えます。
 
 ```bash
-source /opt/ros/jazzy/setup.bash
-mkdir -p ~/ros2_ws/src
-cd ~/ros2_ws/src
-git clone https://github.com/mei36/deadline_countdown.git
-cd ~/ros2_ws
-rosdep install -y --from-paths src --ignore-src
-colcon build --packages-select deadline_countdown
-source install/setup.bash
+$ source /opt/ros/jazzy/setup.bash
+$ mkdir -p ~/ros2_ws/src
+$ cd ~/ros2_ws/src
+$ git clone https://github.com/mei36/deadline_countdown.git
+$ cd ~/ros2_ws
+$ rosdep install -y --from-paths src --ignore-src
+$ colcon build --packages-select deadline_countdown
+$ source install/setup.bash
 ```
 
 ## 使い方
@@ -44,7 +44,7 @@ deadlines:
 ### 起動する
 
 ```bash
-ros2 launch deadline_countdown countdown.launch.py deadlines_file:=$HOME/deadlines.yaml
+$ ros2 launch deadline_countdown countdown.launch.py deadlines_file:=$HOME/deadlines.yaml
 ```
 
 `deadlines_file` を省略すると、付属の例 [config/deadlines.yaml](config/deadlines.yaml) を読みます。
@@ -52,7 +52,7 @@ ros2 launch deadline_countdown countdown.launch.py deadlines_file:=$HOME/deadlin
 別の端末で結果を確認します（先に `source ~/ros2_ws/install/setup.bash` を実行してください）。
 
 ```bash
-ros2 topic echo /deadline/next
+$ ros2 topic echo /deadline/next
 ```
 
 出力の例（日数は実行する日で変わります）:
@@ -83,7 +83,7 @@ data: 'レポート提出: あと23日'
 パラメータは起動時にだけ読みます。値を変えて起動する例:
 
 ```bash
-ros2 run deadline_countdown countdown --ros-args -p deadlines_file:=$HOME/deadlines.yaml -p warn_days:=3
+$ ros2 run deadline_countdown countdown --ros-args -p deadlines_file:=$HOME/deadlines.yaml -p warn_days:=3
 ```
 
 ## 仕様
@@ -96,10 +96,10 @@ ros2 run deadline_countdown countdown --ros-args -p deadlines_file:=$HOME/deadli
 ## テスト
 
 ```bash
-cd ~/ros2_ws
-colcon test --packages-select deadline_countdown
-colcon test-result --verbose
-bash src/deadline_countdown/test/test.bash
+$ cd ~/ros2_ws
+$ colcon test --packages-select deadline_countdown
+$ colcon test-result --verbose
+$ bash src/deadline_countdown/test/test.bash
 ```
 
 ## ライセンス
