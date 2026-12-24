@@ -87,12 +87,12 @@ $ ros2 run deadline_countdown countdown --ros-args -p deadlines_file:=$HOME/dead
 - ファイルを読めない、または書式が違うときは、エラーを表示して配信を止めます。直すと再開します。
 - 日付は PC のタイムゾーンで判断します。Docker コンテナは UTC のことが多いので注意してください。
 
-## 必要なソフトウエア
+## 必要なソフトウェア
 
-- ROS 2(Humble または Jazzy)
-- Python 3 
-- PyYAML ('python3-yaml')
-- pytest (テストを実行する場合)
+- ROS 2 (Humble または Jazzy)
+- Python 3
+- PyYAML（`python3-yaml`)
+- pytest（テストを実行する場合）
 
 
 ## テスト環境
