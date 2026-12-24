@@ -2,15 +2,9 @@
 
 [![test](https://github.com/mei36/deadline_countdown/actions/workflows/test.yml/badge.svg)](https://github.com/mei36/deadline_countdown/actions/workflows/test.yml)
 
-YAMLファイルに書いた締め切りのうち、いちばん近いものまでの残り日数を配信する ROS 2 パッケージです。
-研究室のロボットや画面表示ノードで `/deadline/next` を受け取れば、締め切りを知らせることができます。
+YAMLファイルに書いた締め切りのうち、いちばん近いものまでの残りの日数を配信する ROS 2 パッケージです。
+画面表示ノードで `/deadline/next` を受け取れば、締め切りを知らせることができます。
 
-## 動作環境
-
-GitHub Actions で次の2つの ROS 2 ディストリビューションをテストします。
-
-- Humble (Ubuntu 22.04)
-- Jazzy (Ubuntu 24.04)
 
 ## インストール
 
@@ -93,6 +87,22 @@ $ ros2 run deadline_countdown countdown --ros-args -p deadlines_file:=$HOME/dead
 - ファイルを読めない、または書式が違うときは、エラーを表示して配信を止めます。直すと再開します。
 - 日付は PC のタイムゾーンで判断します。Docker コンテナは UTC のことが多いので注意してください。
 
+## 必要なソフトウエア
+
+- ROS 2(Humble または Jazzy)
+- Python 3 
+- PyYAML ('python3-yaml')
+- pytest (テストを実行する場合)
+
+
+## テスト環境
+
+GitHub Actionsの次の環境でテストします。
+
+- Ubuntu 22.04 + ROS 2 Humble
+- Ubuntu 24.04 + ROS 2 Jazzy
+
+
 ## テスト
 
 ```bash
@@ -102,9 +112,9 @@ $ colcon test-result --verbose
 $ bash src/deadline_countdown/test/test.bash
 ```
 
-## ライセンス
+## 著作権とLICENSE
 
-このソフトウェアは [3条項BSDライセンス](LICENSE) の下で、再頒布と使用が許可されます。
+- このソフトウェアパッケージは、 [3条項BSDライセンス] の下、再頒布および使用が許可されます。
 
 © 2026 Meina Fukazawa
 
