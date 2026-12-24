@@ -6,21 +6,6 @@ YAMLファイルに書いた締め切りのうち、いちばん近いものま�
 画面表示ノードで `/deadline/next` を受け取れば、締め切りを知らせることができます。
 
 
-## インストール
-
-ROS 2 と rosdep、colcon が使える状態で実行してください。Humble の場合は、コマンド中の `jazzy` を `humble` に置き換えてください。
-
-```bash
-$ source /opt/ros/jazzy/setup.bash
-$ mkdir -p ~/ros2_ws/src
-$ cd ~/ros2_ws/src
-$ git clone https://github.com/mei36/deadline_countdown.git
-$ cd ~/ros2_ws
-$ rosdep install -y --from-paths src --ignore-src
-$ colcon build --packages-select deadline_countdown
-$ source install/setup.bash
-```
-
 ## 使い方
 
 ### 締め切りを書く
